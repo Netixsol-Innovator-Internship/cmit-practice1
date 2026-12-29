@@ -1,0 +1,31 @@
+﻿id,language,text,cl100k_tokens,gpt2_tokens
+1,EN,Do you have this wool scarf in black?,9,9
+1,RU,Kya yeh wool scarf black color mein available hai?,12,14
+1,UR,کیا یہ اون کا اسکارف کالے رنگ میں دستیاب ہے؟,39,58
+2,EN,What is the price of the winter deal?,9,9
+2,RU,Winter deal ki price kya hai?,8,9
+2,UR,ونٹر ڈیل کی قیمت کیا ہے؟,26,35
+3,EN,How long does delivery take to Faisalabad?,10,11
+3,RU,Faisalabad mein delivery kitne din mein hoti hai?,13,17
+3,UR,فیصل آباد میں ڈیلیوری کتنے دن میں ہوتی ہے؟,44,58
+4,EN,Can I pay cash on delivery?,7,7
+4,RU,Kya main cash on delivery pay kar sakta hoon?,13,15
+4,UR,کیا میں کیش آن ڈیلیوری ادائیگی کر سکتا ہوں؟,42,61
+5,EN,Please send me the full price list.,8,8
+5,RU,Meharbani karke mujhe poori price list bhej dein.,17,20
+5,UR,براہ کرم مجھے مکمل پرائس لسٹ بھیج دیں۔,37,49
+6,EN,Is there a discount on three scarves?,9,9
+6,RU,Kya teen scarves par discount hai?,9,10
+6,UR,کیا تین اسکارف پر رعایت ہے؟,23,36
+7,EN,My order has not arrived yet.,7,7
+7,RU,Mera order abhi tak nahi aaya.,11,12
+7,UR,میرا آرڈر ابھی تک نہیں آیا۔,28,37
+8,EN,Can I exchange the color if I don't like it?,12,12
+8,RU,Agar mujhe color pasand na aaye to kya exchange ho sakta hai?,19,22
+8,UR,اگر مجھے رنگ پسند نہ آئے تو کیا میں تبدیل کروا سکتا ہوں؟,54,72
+9,EN,Where can I scan the QR code to order?,10,10
+9,RU,Order karne ke liye QR code kahan scan karoon?,14,16
+9,UR,آرڈر کرنے کے لیے کیو آر کوڈ کہاں اسکین کروں؟,44,64
+10,EN,Thank you for the fast service!,7,7
+10,RU,Tez service ke liye shukriya!,11,11
+10,UR,تیز سروس کے لیے شکریہ!,20,31
