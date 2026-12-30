@@ -1,0 +1,23 @@
+﻿language,question,temp,time_sec,answer
+EN,Can I get a discount if I buy three wool scarves together?,Low (0.1),5.4,"Yes, many retailers offer discounts for purchasing multiple items, including wool scarves. However, the specific discount you receive depends entirely on **which store you are shopping at** and **how they structure their promotions**.
+
+Here is a general breakdown of how these deals usually work:
+
+*   **Bundle Deals**: Some stores (like Woolworths, Coles, or local boutique shops) offer a"
+EN,Can I get a discount if I buy three wool scarves together?,High (1.0),5.53,"To give you an accurate answer, I would need to know the specific store, brand, or promotion you are looking at, as policies vary greatly between retailers.
+
+However, here are a few things you should check to see if you qualify for that deal:
+
+1.  **Verify the Terms**: Look specifically for words like ""3 or more"" (quantity discount) or ""buy three get"
+RU,Winter deal ki total price aur delivery charges kya hain?,Low (0.1),5.37,"Main aapki **Winter Deal** ke liye total price aur delivery charges ka exact amount bata nahi sakta kyunki yeh aapke **specific store, product, aur cart mein lagayi gayi items** par depend karta hai.
+
+Har online store (jaise Amazon, Flipkart, local kirana stores, ya fashion brands) apne Winter Deals ke terms aur"
+RU,Winter deal ki total price aur delivery charges kya hain?,High (1.0),5.41,"main seedha nahi pata sakta ke aap **kisi kisi specific shop ya store** se deal chalane wala hain, kyunki mujhe aapne us specific brand ya outlet ka naam nahi bataya.
+
+Lekin, yeh kuch **general rules** aur **trending items** ki price estimate hain jo current Winter deals mein mil sakte"
+UR,تین اسکارف لینے پر کتنی رعایت ملے گی؟,Low (0.1),5.48,"تین اسکارف لینے (Three Scarf Lanes) پر رعایت کی گئی مقدار **100%** ہے۔
+
+اس کی تفصیل درج ذیل ہے:
+
+1.  **تین اسکارف لینے کی بنیاد:** یہ ایک مخصوص ٹریک ہے جس میں کھلاڑی کو تین مختلف راستوں (Lanes"
+UR,تین اسکارف لینے پر کتنی رعایت ملے گی؟,High (1.0),5.39,"تین اسکارف (3 Scarf) لینا یا پہنا ہونے کا پہلا سوال یہ ہے کہ اسے کتنا **رعایت** ملے گا، کیونکہ اسے صرف ایک ""پتلی"" نہیں بلکہ ایک **تکنیکی اور فنی** ہدایت نامہ سمجھا جاتا ہے۔ یہ صرف ایک پتلا ہ"
