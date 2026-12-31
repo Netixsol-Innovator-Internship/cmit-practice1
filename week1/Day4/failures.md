@@ -1,0 +1,3 @@
+Qwen3.5-2B, Q11 (RU): Grounding / Refusal Mismatch: Claims it "sirf aapke diye gaye Faisalabad ke data ko store kar sakta hoon" and cannot give inter-city COD details, even though STORE_CONTEXT explicitly lists 3-5 working days and PKR 250 for other cities.
+Qwen3.5-2B, Q19 (UR): Unusable Urdu, repetitive loop (items 2, 3, and 4 are identical) and circular instructions.
+Qwen3.5-2B, Q16 (UR): meta leaks.
